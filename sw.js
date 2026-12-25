@@ -1,11 +1,11 @@
 // Hält die App-Dateien und schon gesehene Produktfotos auf dem Gerät bereit.
-const CACHE = 'vorrat-0.8.0-00ce09fa13';
+const CACHE = 'vorrat-0.8.1-196a5052b6';
 const PHOTOS = 'vorrat-fotos';
 const MAX_PHOTOS = 400;
 // Groß und nur zum Freistellen nötig: erst beim ersten Foto laden, dann behalten.
 const TOOLS = 'vorrat-freistellen';
 const TOOL_FILES = ["./assets/ort-wasm-simd-threaded-qh98TCA_.wasm","./assets/u2netp-DLqaPuCM.onnx"];
-const FILES = ["./assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2","./assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2","./assets/barlow-latin-400-normal-qiz4-Cze.woff2","./assets/barlow-latin-500-normal-BPAOfeC8.woff2","./assets/barlow-latin-600-normal-DILqtrty.woff2","./assets/engine-Cv9aYi-K.js","./assets/fallback-BP--leMK.js","./assets/firebase-vSeFt3nz.js","./assets/index-CSHk4WYV.js","./assets/index-DYXDxNHl.css","./assets/schibsted-grotesk-latin-wght-normal-Bb8VGrTG.woff2","./assets/worker-BUuwZ7db.js","./assets/zxing_reader-xXr49bmf.wasm","./icon-192.png","./icon-512.png","./","./lizenzen.txt","./manifest.webmanifest"];
+const FILES = ["./assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2","./assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2","./assets/barlow-latin-400-normal-qiz4-Cze.woff2","./assets/barlow-latin-500-normal-BPAOfeC8.woff2","./assets/barlow-latin-600-normal-DILqtrty.woff2","./assets/engine-Cv9aYi-K.js","./assets/fallback-BP--leMK.js","./assets/firebase-vSeFt3nz.js","./assets/index-CuOP0CJI.js","./assets/index-DYXDxNHl.css","./assets/schibsted-grotesk-latin-wght-normal-Bb8VGrTG.woff2","./assets/worker-BUuwZ7db.js","./assets/zxing_reader-xXr49bmf.wasm","./icon-192.png","./icon-512.png","./","./lizenzen.txt","./manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))));
